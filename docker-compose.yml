@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  restore:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: m4-linux-recovery:latest
+    container_name: m4-recovery-runner
+    privileged: true
+    network_mode: host
+    volumes:
+      - /dev/bus/usb:/dev/bus/usb
+      - /var/run/dbus:/var/run/dbus
+      # Mount current host working directory to access local IPSW files
+      - .:/recovery
+    entrypoint: ["/usr/local/bin/idevicerestore"]
+    # Allow terminal interaction for YES/NO prompt responses
+    stdin_open: true
+    tty: true
+
+  detect:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: m4-linux-recovery:latest
+    container_name: m4-recovery-detect
+    privileged: true
+    volumes:
+      - /dev/bus/usb:/dev/bus/usb
+    entrypoint: ["/usr/local/bin/irecovery", "-q"]
