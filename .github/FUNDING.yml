@@ -1,0 +1,8 @@
+# Funding Configuration File
+# See https://docs.github.com/en/code-security/funding/declaring-sponsors-for-your-project for support formats.
+
+github: [yourusername]
+ko_fi: yourusername
+patreon: yourusername
+tidelift: npm/m4-linux-recovery
+custom: ["https://libimobiledevice.org"]

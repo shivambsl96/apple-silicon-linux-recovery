@@ -1,0 +1,8 @@
+# CODEOWNERS Configuration File
+# See https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Global owners for all files in repository
+*       @yourusername
+/scripts/ @yourusername
+/bin/     @yourusername
+/docs/    @yourusername
