@@ -1,0 +1,24 @@
+# Temporary restore logs
+logs/
+*.log
+
+# macOS Restore IPSW packages (huge binaries)
+*.ipsw
+*.zip
+
+# Container temporary build targets
+.docker/
+.podman/
+build/
+
+# IDE settings
+.vscode/
+.idea/
+.DS_Store
+
+# Local outreach drafts and audit reports (excluded from public repo)
+community_replies/
+AUDIT_REPORT.md
+
+# GitHub Action Workflows (requires specialized GitHub token scopes to modify)
+.github/workflows/
